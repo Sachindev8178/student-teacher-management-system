@@ -13,6 +13,7 @@ import java.util.List;
 @RestController
 @RequestMapping("/api/v1/students")
 public class StudentController {
+    //project maintained by Sachin kumar dev
     @Autowired
     StudentService studentService;
 
@@ -50,6 +51,7 @@ public class StudentController {
     @PostMapping
     public ResponseEntity<String> addStudent(@RequestBody Student student){
         try {
+
             String response= studentService.addStudent(student);
             return new ResponseEntity<>(response, HttpStatus.CREATED);
         }
