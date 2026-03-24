@@ -20,11 +20,14 @@ public class Student {
 
     private int age;
 
-    public Student(int age,int marks,String name,int id) {
+    private int rollNo;
+
+    public Student(int age,int marks,String name,int id,int rollNo) {
         this.age = age;
         this.id=id;
         this.name=name;
         this.marks=marks;
+        this.rollNo=rollNo;
     }
 
     public int getAge() {
@@ -57,5 +60,12 @@ public class Student {
 
     public void setName(String name) {
         this.name = name;
+    }
+
+    public int getRollNo() {
+        return rollNo;
+    }
+    public void setRollNo(int rollNo){
+        this.rollNo=rollNo;
     }
 }
